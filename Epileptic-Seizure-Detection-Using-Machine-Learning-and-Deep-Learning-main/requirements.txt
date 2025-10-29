@@ -1,0 +1,14 @@
+numpy
+pandas
+scikit-learn
+xgboost
+torch
+pytorch-tabnet
+tensorflow
+matplotlib
+seaborn
+joblib
+scipy
+tqdm
+imbalanced-learn
+kaggle
